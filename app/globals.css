@@ -1,0 +1,19 @@
+/* Reset mínimo — Tailwind não é necessário pois os estilos do widget são inline */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Remove scrollbar do iframe widget */
+.widget-iframe {
+  scrollbar-width: none;
+}
+.widget-iframe::-webkit-scrollbar {
+  display: none;
+}

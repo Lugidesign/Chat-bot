@@ -1,0 +1,47 @@
+{
+  "clientId": "demo-001",
+  "companyName": "Barbearia Dom Xila",
+  "logoUrl": "https://placehold.co/120x40/6C3FE8/white?text=Modern",
+
+  "primaryColor": "#6C3FE8",
+  "backgroundColor": "#FFFFFF",
+  "fontFamily": "'Inter', sans-serif",
+  "characterName": "Joaquim",
+
+  "tone": "amigável",
+  "systemPrompt": "És o assistente virtual da Barbearia Dom Xila. Ajudas clientes com informações sobre serviços, preços, horários e agendamentos. Quando o cliente quiser marcar uma consulta, usa o marcador especial [AGENDAR]. Quando não souberes responder a algo, usa o marcador [ESCALAR]. Responde SEMPRE no mesmo idioma que o utilizador te escreve.",
+  "fallbackMessage": "Não tenho essa informação agora, mas posso ligar-te a um membro da nossa equipa!",
+  "humanContactLabel": "Falar com a equipa",
+  "humanContactLink": "https://wa.me/351912345678",
+
+  "faq": [
+    {
+      "question": "Quais são os horários de funcionamento?",
+      "answer": "Estamos abertos de Segunda a Sábado, das 9h às 19h. Domingo fechado.",
+      "keywords": ["horário", "hora", "aberto", "fecha", "funcionamento"]
+    },
+    {
+      "question": "Quais são os preços dos serviços?",
+      "answer": "Corte de cabelo: €15 | Barba: €10 | Corte + Barba: €22 | Tratamento capilar: €35",
+      "keywords": ["preço", "custo", "quanto", "valor", "serviço"]
+    },
+    {
+      "question": "Como posso marcar uma consulta?",
+      "answer": "Podes marcar diretamente aqui pelo chat! Basta dizer que queres agendar e eu trato do resto.",
+      "keywords": ["marcar", "agendar", "reservar", "consulta", "appointment"]
+    },
+    {
+      "question": "Onde ficam localizados?",
+      "answer": "Estamos na Rua de Cambaia 67, 7160-275 Vila Viçosa, Portugal",
+      "keywords": ["morada", "localização", "onde", "endereço", "metro"]
+    }
+  ],
+
+  "appointmentEnabled": true,
+  "barbers": ["Dom Xila", "Gonçalo Alegrias"],
+  "appointmentEmailTo": "reservas@barbearia-modern.com",
+  "appointmentEmailFrom": "noreply@seudominio.com",
+
+  "widgetPosition": "bottom-right",
+  "welcomeMessage": "Olá! 👋 Sou o Joaquim, assistente virtual da Barbearia Dom Xila. Como posso ajudar?"
+}

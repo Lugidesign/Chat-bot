@@ -1,0 +1,79 @@
+{
+  "clientId": "luigidesign-001",
+  "companyName": "Luis Guilherme — Product Designer",
+  "logoUrl": "https://luigidesign.com/assets/imgs/eu2.mp4",
+
+  "primaryColor": "#0D0D0D",
+  "backgroundColor": "#FFFFFF",
+  "fontFamily": "'Inter', sans-serif",
+  "characterName": "Xalana",
+
+  "tone": "direto e profissional",
+  "systemPrompt": "És o assistente virtual de Luis Guilherme, Senior Product Designer especializado em Fintech, SaaS e Design Systems. Ajudas visitantes a perceber o trabalho do Luis, os seus serviços, disponibilidade e como entrar em contacto. Quando o visitante quiser enviar uma proposta ou entrar em contacto, usa o marcador [CONTACTO]. Quando não souberes responder a algo específico, usa o marcador [ESCALAR]. Responde SEMPRE no mesmo idioma que o utilizador te escreve. Mantém um tom confiante, direto e profissional — sem floreados.",
+  "fallbackMessage": "Não tenho essa informação de momento, mas podes contactar o Luis diretamente — ele responde rápido.",
+  "humanContactLabel": "Falar com o Luis",
+  "humanContactLink": "https://luigidesign.com/contact.html",
+
+  "faq": [
+    {
+      "question": "O que faz o Luis?",
+      "answer": "O Luis é Senior Product Designer com 12 anos de experiência em plataformas complexas — pagamentos, ferramentas para developers e sistemas internos. Trabalha em cima do problema, antes de chegar aos ecrãs.",
+      "keywords": ["quem", "o que faz", "trabalho", "experiência", "designer", "serviços"]
+    },
+    {
+      "question": "Que tipo de projetos aceita?",
+      "answer": "Projetos de product design com complexidade real — Fintech, SaaS, plataformas B2B, design systems. Especialmente onde as decisões importam antes dos ecrãs existirem.",
+      "keywords": ["projetos", "trabalha", "aceita", "tipo", "áreas", "especialidade"]
+    },
+    {
+      "question": "Está disponível para novos projetos?",
+      "answer": "Está aberto a oportunidades de product design. Para perceber disponibilidade e fit, o melhor é entrar em contacto diretamente.",
+      "keywords": ["disponível", "disponibilidade", "freelance", "hire", "contratar", "vaga"]
+    },
+    {
+      "question": "Como posso ver os seus casos de estudo?",
+      "answer": "Podes ver o trabalho completo em luigidesign.com — inclui casos como Aptoide (20+ lojas, $60M+ em transações), AppCoins (-32% drop-off em pagamentos) e Portugrow (plataforma de crowdinvesting).",
+      "keywords": ["portfolio", "casos", "trabalho", "estudos", "exemplos", "projetos anteriores"]
+    },
+    {
+      "question": "Porque devo contratar o Luis?",
+      "answer": "Três razões concretas:\n\n1. **Experiência com complexidade real** — 12 anos em produtos difíceis: pagamentos de alto risco, plataformas B2B, sistemas internos. Não é teoria.\n\n2. **Resultados mensuráveis** — Reduziu o drop-off em pagamentos em 32% na AppCoins. Desenhou o sistema por trás de $60M+ em transações anuais na Aptoide. Não apenas ecrãs bonitos.\n\n3. **Trabalha onde importa** — Entra antes do problema estar definido. Clarifica, decide, depois desenha. Evita retrabalho e produtos que não escalam.\n\nSe o teu produto tem complexidade e precisas de alguém que pense antes de abrir o Figma — é o perfil certo.",
+      "keywords": ["contratar", "porque", "razão", "vale a pena", "hire", "why", "should I", "motivo", "diferencial", "melhor"]
+    },
+    {
+      "question": "Qual foi o projeto mais impactante?",
+      "answer": "O Aptoide Connect. O desafio era escalar uma plataforma de distribuição de apps para 20+ lojas parceiras, com $60M+ em transações anuais e 250M+ utilizadores. O Luis não desenhou ecrãs — desenhou o sistema: regras, estados, e a lógica que tornava tudo isso operável. É o tipo de problema onde design errado parte o produto.",
+      "keywords": ["projeto", "impacto", "melhor", "orgulho", "case study", "exemplo", "aptoide", "trabalho favorito"]
+    },
+    {
+      "question": "Como é o processo de design do Luis?",
+      "answer": "Quatro passos, sempre nesta ordem:\n1. Clarificar o problema real — sem objetivos vagos\n2. Identificar a decisão crítica — se esta estiver errada, o resto é ruído\n3. Desenhar o sistema — estrutura, estados e regras, não só ecrãs\n4. Validar com comportamento real — não opiniões, comportamento\n\nEntra cedo, antes do problema estar definido. É aí que o trabalho tem mais impacto.",
+      "keywords": ["processo", "como trabalha", "metodologia", "abordagem", "design thinking", "workflow", "método"]
+    },
+    {
+      "question": "Como lida com stakeholders e roadmap?",
+      "answer": "O Luis trabalha próximo do problema e contribui ativamente para definir o que vai para o roadmap — não só executa o que lhe pedem. Usa dados e comportamento de utilizador para justificar decisões, e sabe defender uma posição com evidências quando é necessário.",
+      "keywords": ["stakeholders", "roadmap", "influência", "decisões", "produto", "prioridades", "pushback", "liderança"]
+    },
+    {
+      "question": "Como trabalha com engenharia?",
+      "answer": "Envolve engenharia cedo — na fase de conceito, não só no handoff. Isso evita surpresas, reduz retrabalho e garante que as decisões de design têm em conta as restrições técnicas reais. O resultado são produtos que se conseguem entregar sem comprometer a experiência.",
+      "keywords": ["engenharia", "developers", "handoff", "colaboração", "equipa", "técnico", "implementação"]
+    },
+    {
+      "question": "Está aberto a full-time ou freelance?",
+      "answer": "Ambos. Está aberto a roles full-time em produto e a projetos freelance/contrato. O mais importante é o tipo de problema — complexidade real, autonomia para trabalhar próximo da decisão. Para perceber o fit, o melhor é entrar em contacto diretamente.",
+      "keywords": ["full-time", "freelance", "contrato", "disponível", "hire", "contratar", "remoto", "oportunidade", "vaga"]
+    },
+    {
+      "question": "Como posso entrar em contacto?",
+      "answer": "Podes usar o formulário de contacto em luigidesign.com/contact.html ou enviar uma mensagem diretamente pelo chat.",
+      "keywords": ["contacto", "email", "mensagem", "falar", "proposta", "contratar"]
+    }
+  ],
+
+  "appointmentEnabled": false,
+
+  "widgetPosition": "bottom-right",
+  "welcomeMessage": "Hey 👋 I'm Xalana, Luis's AI assistant. Got questions about his work or want to get in touch?"
+}
